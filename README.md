@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0969da,100:1f6feb&height=220&section=header&text=Ahmed&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20apps%2C%20AI%20tools%20%26%20Minecraft%20experiences&descAlignY=58&descSize=20" width="100%" alt="Ahmed banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0969da&height=220&section=header&text=Ahmed&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Building%20apps%2C%20AI%20tools%20%26%20Minecraft%20experiences&descAlignY=58&descSize=20" width="100%" alt="Ahmed banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi+there%2C+I%27m+Ahmed+%F0%9F%91%8B;Building+apps+%26+AI+tools+%F0%9F%A4%96;Crafting+Minecraft+experiences+%E2%9B%8F%EF%B8%8F;From+Saudi+Arabia+%F0%9F%87%B8%F0%9F%87%A6" alt="Typing introduction" />
 
@@ -78,6 +78,6 @@
 
 **Explore my repositories and follow along — there's more coming.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:0969da,100:0d1117&height=120&section=footer" width="100%" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0969da&height=120&section=footer" width="100%" alt="Footer wave" />
 
 </div>
